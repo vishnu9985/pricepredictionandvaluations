@@ -11,6 +11,7 @@
 cd server
 npm install
 npm start
+node index.js
 # ✅ Runs at http://localhost:5000
 ```
 
